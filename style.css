@@ -1,0 +1,370 @@
+body{
+    font-family:'Segoe UI', sans-serif;
+    margin:0;
+    background-color:#f4f6f7;
+    color:#333;
+}
+.navbar{
+    background-color:#233b61;
+padding:1rem;
+display:flex;
+flex-direction:column;
+align-items:center;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.hero{
+  display: flex;
+  flex-direction: column; 
+  align-items: center;
+}
+
+.hero-image img{
+    max-width:80%;
+border-radius:8px;
+}
+
+.services-grid {
+    display: grid; 
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+.services-card{
+background: white;
+padding: 20px;
+border-left: 5px solid #f39c12;
+box-shadow:0 4px 6px rgba(0,0,0,0.1);
+}
+
+@media (min-width: 768px){
+.navbar{
+    flex-direction:row; /* Masaüstünde linklerin yan yana dizilmesi için  */
+    justify-content:space-between;
+    padding:1rem 10%;
+}
+
+.hero{
+    flex-direction:row; /* Masaüstünde resim ve yazının yan yana gelmesi için  */
+    text-align: left;
+    padding: 4rem 10%;
+    align-items:center;
+}
+
+.hero-content, .hero-image {
+    flex:1;
+}
+.services-grid{
+    grid-template-columns: repeat(3, 1fr);
+padding:40px 10%;
+}
+}
+
+.pricing-container {
+    display: flex; 
+    flex-wrap: wrap; 
+    justify-content: center;
+    gap: 20px;
+    padding: 50px;
+}
+
+
+.main-container {
+    background-color: #f4f6f7; 
+    min-height: 100vh;
+    padding-bottom: 50px;
+}
+
+.page-header {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.page-header h1 {
+    color: #233b61; 
+    font-size: 2.5rem;
+}
+
+
+.pricing-wrapper {
+    display: flex; 
+    flex-wrap: wrap; 
+    justify-content: center; 
+    gap: 30px; 
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* 3. KART TASARIMI */
+.card {
+    background: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    width: 320px;
+    padding: 30px;
+    position: relative; 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    transform: translateY(-10px); 
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+
+.card.popular {
+    border: 2px solid #f39c12; 
+    transform: scale(1.05); 
+}
+
+.badge {
+    background-color: #f39c12; 
+    color: white;
+    padding: 6px 15px;
+    border-radius: 20px;
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-weight: bold;
+    font-size: 0.8rem;
+}
+
+
+.price-box {
+    margin: 20px 0;
+    color: #233b61; 
+}
+
+.amount {
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.card-body ul {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+    margin: 20px 0;
+}
+
+.card-body li {
+    padding: 8px 0;
+    color: #333333; 
+}
+
+
+.disabled {
+    color: #7f8c8d !important; 
+    text-decoration: line-through; 
+    opacity: 0.6;
+}
+
+
+.btn {
+    display: block;
+    text-align: center;
+    padding: 12px;
+    background-color: #233b61;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn-primary {
+    background-color: #f39c12; 
+}
+
+.btn:hover {
+    background-color: #3498db; 
+}
+
+
+.logo {
+    display: flex;
+    align-items: center; /* Logoyu ve metni dikeyde ortalar */
+    gap: 30px;           /* Logo ile metin arasındaki boşluk */
+}
+
+/* Logonun Büyüklüğü */
+.logo img {
+    height: 150px;        
+    width: auto;        
+    object-fit: contain; /* Görselin kutu içinde bozulmadan durmasını sağlar */
+    transition: 0.4s;    /* Fareyle üzerine gelince yumuşak hareket eder */
+}
+
+/* Logo Üzerine Gelince Hafif Efekt (Opsiyonel) */
+.logo img:hover {
+    transform: scale(1.05); /* Çok hafif büyüterek canlılık katar */
+}
+
+/* Logo yanındaki metnin rengini turuncu yapıyoruz */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #f39c12; /* Marka Rehberi: Turuncu Vurgu Rengi */
+    font-weight: bold;
+    font-size: 1.2rem; /* Yazıyı biraz daha belirgin yapmak için */
+}
+
+
+.logo span {
+    color: #f39c12 !important; 
+}
+
+/* ÖZEL TURUNCU OVAL BUTON TASARIMI  */
+.asena-btn {
+    display: inline-block;
+    padding: 16px 45px;
+    background-color: #f39c12; /* Marka Rehberi: Vurgu Turuncusu  */
+    color: white !important;
+    text-decoration: none; /* Alt çizgiyi kaldırır */
+    border-radius: 50px; /* Tam oval  köşeler */
+    font-weight: 800; /* Daha kalın ve profesyonel yazı */
+    font-size: 14px;
+    letter-spacing: 1px;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); /* efekt*/
+    box-shadow: 0 8px 20px rgba(243, 156, 18, 0.3); /* Turuncu gölge  */
+    border: 2px solid #f39c12;
+}
+
+/* Fareyle üzerine gelince  oluşan efektler */
+.asena-btn:hover {
+    background-color: #233b61; 
+    border-color: #233b61;
+    transform: translateY(-5px) scale(1.02); 
+    box-shadow: 0 12px 25px rgba(35, 59, 97, 0.4); 
+}
+
+/* Kartın dış çerçevesi ve 3D derinliği */
+.team-card {
+    width: 300px;
+    height: 400px;
+    perspective: 1000px; /* Bu olmazsa kart 3D dönmez, dümdüz görünür! */
+}
+
+/* Kartın içindeki asıl dönen kutu */
+.card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s; /* Dönüş hızı */
+    transform-style: preserve-3d;
+}
+
+/* Mouse ile üzerine gelince 180 derece döndür */
+.team-card:hover .card-inner {
+    transform: rotateY(180deg);
+}
+
+/* Ön ve Arka yüzlerin ortak ayarları */
+.card-front, .card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden; /* Arkası dönükken yüzey görünmesin */
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Arka yüzü başlangıçta ters çevir ki dönünce düzelsin */
+.card-back {
+    background-color: #233b61; /* Q-Line Kurumsal Laciverti */
+    color: white;
+    transform: rotateY(180deg);
+    padding: 20px;
+}
+
+/* --- EKİBİMİZ SAYFASI ÖZEL DÜZELTMELERİ --- */
+
+/* 1. Kartları yan yana ve ortalı dizer */
+.team-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px 10%;
+}
+
+/* 2. Devasa fotoğrafları dizginleyen kritik kod */
+/* Fotoğrafları kesmeden, insanların tamamını gösterecek ayar */
+.card-front img {
+    width: 100%;           /* Genişliği kart kadar yap */
+    height: 280px;         /* Yüksekliği biraz daha artırdık (daha fazla alan) */
+    object-fit: contain;   /* RESMİ KESMEZ: İnsanın tamamını kutuya sığdırır */
+    object-position: top;  /* Önceliği kafaya/üst kısma verir, üstü asla kesmez */
+    background-color: #fff; /* Resim tam sığmazsa kenarlar beyaz kalsın (sırıtmaz) */
+    border-radius: 15px 15px 0 0;
+    padding: 10px;         /* İnsanın karta değmemesi için hafif iç boşluk */
+}
+
+/* 3. Kart ön yüzü için arka plan ve düzen */
+.card-front {
+    background-color: white;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    justify-content: flex-start; /* Yazıları resmin altına çekmek için */
+}
+
+/* 4. Kart içi metinleri güzelleştirme */
+.card-front h3 {
+    margin-top: 15px;
+    color: #233b61;
+}
+
+.card-front p {
+    color: #f39c12;
+    font-weight: bold;
+}
+
+/* --- EKİBİMİZ SAYFASI: FOTOĞRAF VE DÜZEN AYARLARI --- */
+
+/* 1. Fotoğrafları karta orantılı şekilde sığdırır */
+.card-front img {
+    width: 100%;           /* Kartın genişliğine yay */
+    height: 250px;         /* Yüksekliği sabitle */
+    object-fit: cover;     /* Resim ezilmesin, profesyonelce kırpılsın */
+    border-radius: 15px 15px 0 0; /* Sadece üst köşeleri yuvarla */
+}
+
+/* 2. Kartları yan yana ve sayfa ortasına dizer */
+.team-grid {
+    display: flex;
+    flex-wrap: wrap;       /* Sığmazlarsa alt satıra geçsinler */
+    justify-content: center;
+    gap: 30px;             /* Kartlar arası boşluk */
+    padding: 40px 5%;
+}
+
+/* 3. Kart ön yüzü için ek düzenlemeler */
+.card-front {
+    background-color: white;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    justify-content: flex-start; /* İçeriği yukarıdan başlat */
+}
+
+.card-front h3 {
+    margin-top: 20px;
+    color: #233b61;        /* Kurumsal lacivert */
+}
+
+.card-front p {
+    color: #f39c12;        /* Vurgu turuncusu */
+    font-weight: bold;
+    margin-bottom: 15px;
+}

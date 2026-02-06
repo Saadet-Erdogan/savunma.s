@@ -1,0 +1,21 @@
+Q-LINE BRAND STYLE GUIDE
+---------------------------------------------
+Kendi konseptinizi belirleseniz bile renk uyumu konusunda
+bu kodlardan ilham alabilirsiniz.
+
+ANA RENKLER (Primary):
+----------------------
+Lacivert (Kurumsal): #233b61
+Açık Mavi (Hover):   #3498db
+
+VURGU RENKLERİ (Accent):
+------------------------
+Turuncu (Dikkat):    #f39c12
+Kırmızı (Uyarı/Red): #e74c3c
+Yeşil (Onay/Fiyat):  #27ae60
+
+ZEMİN VE YAZI (Neutral):
+------------------------
+Arka Plan (Gri):     #f4f6f7
+Yazı (Koyu Gri):     #333333
+Yazı (Hafif Gri):    #7f8c8d
